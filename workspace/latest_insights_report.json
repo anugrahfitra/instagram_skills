@@ -1,0 +1,704 @@
+{
+  "ok": true,
+  "analyzed_at": "2026-12-19T08:02:41.915894+00:00",
+  "log_path": "workspace/content_logs.json",
+  "min_age_hours": 24.0,
+  "formula": "(shares * 3) + (saved * 2) + (comments * 1.5) + (plays * 0.05)",
+  "total_entries": 24,
+  "eligible_count": 21,
+  "evaluated_count": 21,
+  "total_evaluated_history": 21,
+  "skipped_count": 3,
+  "failed_count": 0,
+  "dry_run": false,
+  "top_performer": {
+    "rank": 1,
+    "media_id": "17947360173099262",
+    "reel_type": "REGULAR",
+    "experiment_group": "baseline-import",
+    "ab_result": "WINNER",
+    "hook": "Kalau kamu masih sering gampang kepancing emosi di kantor atau gampang tergoda checkout barang cuma karena lagi diskon, lima aturan ini bisa jadi tamparan sehat buat beberapa tahun ke depan.",
+    "performance_score": 317.35,
+    "insights": {
+      "plays": 4807,
+      "reach": 2789,
+      "likes": 111,
+      "comments": 0,
+      "shares": 7,
+      "saved": 28,
+      "views": 4807,
+      "metric_note": "plays dipetakan dari views (standar v27.0)"
+    },
+    "published_at": "2026-12-13T02:49:07+0000",
+    "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+  },
+  "lowest_performer": {
+    "rank": 21,
+    "media_id": "18118477601156668",
+    "reel_type": "REGULAR",
+    "experiment_group": "baseline-import",
+    "ab_result": "LOSER",
+    "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+    "performance_score": 40.2,
+    "insights": {
+      "plays": 604,
+      "reach": 433,
+      "likes": 17,
+      "comments": 0,
+      "shares": 0,
+      "saved": 5,
+      "views": 604,
+      "metric_note": "plays dipetakan dari views (standar v27.0)"
+    },
+    "published_at": "2026-12-16T10:12:02+0000",
+    "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "media_id": "17947360173099262",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "WINNER",
+      "hook": "Kalau kamu masih sering gampang kepancing emosi di kantor atau gampang tergoda checkout barang cuma karena lagi diskon, lima aturan ini bisa jadi tamparan sehat buat beberapa tahun ke depan.",
+      "performance_score": 317.35,
+      "insights": {
+        "plays": 4807,
+        "reach": 2789,
+        "likes": 111,
+        "comments": 0,
+        "shares": 7,
+        "saved": 28,
+        "views": 4807,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-13T02:49:07+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 2,
+      "media_id": "18105656333553824",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang lagi nyusun rencana keuangan dan karier buat beberapa tahun ke depan, lima pegangan ini layak banget disimpan dari sekarang.",
+      "performance_score": 188.75,
+      "insights": {
+        "plays": 2775,
+        "reach": 1698,
+        "likes": 41,
+        "comments": 0,
+        "shares": 6,
+        "saved": 16,
+        "views": 2775,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-11T14:01:13+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 3,
+      "media_id": "18615847588065964",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang masih harus ngantor sampai Jumat tapi gaji udah mulai mepet, cek tiga pengeluaran ini sebelum asal pangkas. Kadang yang perlu diubah itu cara belanjanya, bukan langsung dicoret dari anggaran.",
+      "performance_score": 180.75,
+      "insights": {
+        "plays": 2955,
+        "reach": 1815,
+        "likes": 63,
+        "comments": 0,
+        "shares": 1,
+        "saved": 15,
+        "views": 2955,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-05T15:10:28+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 4,
+      "media_id": "17940000186407667",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Memasuki fase ekonomi yang terus berubah dari 2026 sampai 2030 nanti, cara kita mengelola ego dan uang bakal sangat menentukan seberapa tenang kita menjalani hari.",
+      "performance_score": 162.95,
+      "insights": {
+        "plays": 2759,
+        "reach": 1682,
+        "likes": 56,
+        "comments": 0,
+        "shares": 3,
+        "saved": 8,
+        "views": 2759,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-12T06:09:23+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 5,
+      "media_id": "17935965399423672",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Pas gajian, kamu lihat jatah uang makan dan langsung kepikiran buat motongnya. Sebelum ngurangin, coba tanya: “Kalau ini dikurangi, apa yang ikut aku korbankan?”",
+      "performance_score": 143.6,
+      "insights": {
+        "plays": 2392,
+        "reach": 1450,
+        "likes": 63,
+        "comments": 0,
+        "shares": 0,
+        "saved": 12,
+        "views": 2392,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-05T02:13:49+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 6,
+      "media_id": "18106040153388055",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang kerja kantoran dan masih buka chat kantor pas makan malam, coba cek lagi: mana yang memang perlu ditangani sekarang, mana yang bisa menunggu besok?",
+      "performance_score": 142.6,
+      "insights": {
+        "plays": 2432,
+        "reach": 1409,
+        "likes": 58,
+        "comments": 0,
+        "shares": 1,
+        "saved": 9,
+        "views": 2432,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-09T13:33:21+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 7,
+      "media_id": "17969879888979359",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Gaji belum masuk, tapi sebagian sudah kebagian buat bayar cicilan. Pas gajian nanti, coba jumlahin dulu semua tagihan paylater dan cicilan HP. Dari situ kelihatan berapa uang yang benar-benar bisa kamu pakai bulan ini.",
+      "performance_score": 137.2,
+      "insights": {
+        "plays": 2624,
+        "reach": 1605,
+        "likes": 28,
+        "comments": 0,
+        "shares": 0,
+        "saved": 3,
+        "views": 2624,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-04T05:03:33+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 8,
+      "media_id": "18058261805597062",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang akhir-akhir ini sering kepikiran buat langsung resign tiap kali kerjaan terasa berat, coba tahan dulu sebentar.",
+      "performance_score": 136.1,
+      "insights": {
+        "plays": 2162,
+        "reach": 1606,
+        "likes": 58,
+        "comments": 2,
+        "shares": 3,
+        "saved": 8,
+        "views": 2162,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-11T14:00:48+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 9,
+      "media_id": "18107937017383453",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Saat kondisi keuangan terasa makin ketat, godaan buat cari jalan pintas justru biasanya makin besar.",
+      "performance_score": 129.85,
+      "insights": {
+        "plays": 2077,
+        "reach": 1448,
+        "likes": 50,
+        "comments": 0,
+        "shares": 4,
+        "saved": 7,
+        "views": 2077,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-12T06:09:01+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 10,
+      "media_id": "17999735333842261",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Kalau akhir-akhir ini kamu merasa pengeluaran makin terasa berat sementara pemasukan segitu-gitu aja, tiga batasan di atas bisa jadi rem paling realistis buat diamankan sekarang.",
+      "performance_score": 129.8,
+      "insights": {
+        "plays": 2216,
+        "reach": 1569,
+        "likes": 68,
+        "comments": 0,
+        "shares": 1,
+        "saved": 8,
+        "views": 2216,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-13T02:49:37+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 11,
+      "media_id": "18101630393442919",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Kapan hemat masih membantu, dan kapan malah bikin kamu menunda pengeluaran yang memang perlu? Pas cek pengeluaran bulan ini, coba pisahkan dua hal itu.",
+      "performance_score": 127.15,
+      "insights": {
+        "plays": 1983,
+        "reach": 1244,
+        "likes": 59,
+        "comments": 0,
+        "shares": 4,
+        "saved": 8,
+        "views": 1983,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-03T09:54:00+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 12,
+      "media_id": "18134066162308882",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+      "performance_score": 123.75,
+      "insights": {
+        "plays": 1995,
+        "reach": 1362,
+        "likes": 28,
+        "comments": 0,
+        "shares": 4,
+        "saved": 6,
+        "views": 1995,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-16T10:11:45+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 13,
+      "media_id": "17952298299127347",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang kerja kantoran dan mulai mikir soal penghasilan di luar gaji, coba petakan dulu apa yang sudah kamu punya.",
+      "performance_score": 119.6,
+      "insights": {
+        "plays": 2032,
+        "reach": 1093,
+        "likes": 37,
+        "comments": 0,
+        "shares": 0,
+        "saved": 9,
+        "views": 2032,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-10T11:49:46+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 14,
+      "media_id": "18107713925390139",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+      "performance_score": 74.8,
+      "insights": {
+        "plays": 816,
+        "reach": 598,
+        "likes": 12,
+        "comments": 0,
+        "shares": 4,
+        "saved": 11,
+        "views": 816,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-16T10:11:24+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 15,
+      "media_id": "18168220465497432",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang baru mulai kerja tapi udah sibuk balas chat, pilih satu kebiasaan kecil dari jadwal ini buat dicoba besok. Jamnya contoh, bukan aturan. Geser sesuai jam kerja dan waktu istirahatmu.",
+      "performance_score": 74.2,
+      "insights": {
+        "plays": 964,
+        "reach": 599,
+        "likes": 18,
+        "comments": 0,
+        "shares": 4,
+        "saved": 7,
+        "views": 964,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-08T12:26:15+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 16,
+      "media_id": "18136317973749386",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang tiap gajian langsung mikir, “Cukup nggak sampai akhir bulan?”, coba bagi uangnya sebelum mulai belanja.",
+      "performance_score": 73.3,
+      "insights": {
+        "plays": 906,
+        "reach": 555,
+        "likes": 11,
+        "comments": 0,
+        "shares": 6,
+        "saved": 5,
+        "views": 906,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-06T02:18:38+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 17,
+      "media_id": "18135008095864386",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Pas gajian, coba catat dulu biaya yang wajib kamu bayar, termasuk ongkos buat berangkat kerja. Baru bagi sisanya ke pos lain.",
+      "performance_score": 69.6,
+      "insights": {
+        "plays": 792,
+        "reach": 464,
+        "likes": 6,
+        "comments": 0,
+        "shares": 8,
+        "saved": 3,
+        "views": 792,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-02T10:18:09+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 18,
+      "media_id": "18026943440942009",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang tiap gajian langsung mikir, “Cukup nggak sampai akhir bulan?”, coba bagi uangnya sebelum mulai belanja.",
+      "performance_score": 68.5,
+      "insights": {
+        "plays": 830,
+        "reach": 527,
+        "likes": 10,
+        "comments": 0,
+        "shares": 3,
+        "saved": 9,
+        "views": 830,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-06T02:18:51+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 19,
+      "media_id": "17998227141113446",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Kalau selama ini nabungnya nunggu sisa gaji, coba balik urutannya pas gajian berikutnya.",
+      "performance_score": 46.9,
+      "insights": {
+        "plays": 678,
+        "reach": 369,
+        "likes": 8,
+        "comments": 0,
+        "shares": 3,
+        "saved": 2,
+        "views": 678,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-01T08:04:16+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 20,
+      "media_id": "18236322322330433",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Buat kamu yang kerja kantoran dan masih buka chat kantor pas makan malam, coba cek lagi: mana yang memang perlu ditangani sekarang, mana yang bisa menunggu besok?",
+      "performance_score": 43.8,
+      "insights": {
+        "plays": 876,
+        "reach": 527,
+        "likes": 22,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "views": 876,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-09T13:33:13+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    },
+    {
+      "rank": 21,
+      "media_id": "18118477601156668",
+      "reel_type": "REGULAR",
+      "experiment_group": "baseline-import",
+      "ab_result": "LOSER",
+      "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+      "performance_score": 40.2,
+      "insights": {
+        "plays": 604,
+        "reach": 433,
+        "likes": 17,
+        "comments": 0,
+        "shares": 0,
+        "saved": 5,
+        "views": 604,
+        "metric_note": "plays dipetakan dari views (standar v27.0)"
+      },
+      "published_at": "2026-12-16T10:12:02+0000",
+      "evaluated_at": "2026-12-19T08:02:41.915894+00:00"
+    }
+  ],
+  "ab_tests": [
+    {
+      "experiment_group": "baseline-import",
+      "status": "DECIDED",
+      "variant_count": 21,
+      "winner_media_id": "17947360173099262",
+      "winner_reel_type": "REGULAR",
+      "winner_hook": "Kalau kamu masih sering gampang kepancing emosi di kantor atau gampang tergoda checkout barang cuma karena lagi diskon, lima aturan ini bisa jadi tamparan sehat buat beberapa tahun ke depan.",
+      "score_diff": 128.6,
+      "score_ratio": 1.68,
+      "variants": [
+        {
+          "media_id": "17947360173099262",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Kalau kamu masih sering gampang kepancing emosi di kantor atau gampang tergoda checkout barang cuma karena lagi diskon, lima aturan ini bisa jadi tamparan sehat buat beberapa tahun ke depan.",
+          "performance_score": 317.35,
+          "ab_result": "WINNER"
+        },
+        {
+          "media_id": "18105656333553824",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang lagi nyusun rencana keuangan dan karier buat beberapa tahun ke depan, lima pegangan ini layak banget disimpan dari sekarang.",
+          "performance_score": 188.75,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18615847588065964",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang masih harus ngantor sampai Jumat tapi gaji udah mulai mepet, cek tiga pengeluaran ini sebelum asal pangkas. Kadang yang perlu diubah itu cara belanjanya, bukan langsung dicoret dari anggaran.",
+          "performance_score": 180.75,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17940000186407667",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Memasuki fase ekonomi yang terus berubah dari 2026 sampai 2030 nanti, cara kita mengelola ego dan uang bakal sangat menentukan seberapa tenang kita menjalani hari.",
+          "performance_score": 162.95,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17935965399423672",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Pas gajian, kamu lihat jatah uang makan dan langsung kepikiran buat motongnya. Sebelum ngurangin, coba tanya: “Kalau ini dikurangi, apa yang ikut aku korbankan?”",
+          "performance_score": 143.6,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18106040153388055",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang kerja kantoran dan masih buka chat kantor pas makan malam, coba cek lagi: mana yang memang perlu ditangani sekarang, mana yang bisa menunggu besok?",
+          "performance_score": 142.6,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17969879888979359",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Gaji belum masuk, tapi sebagian sudah kebagian buat bayar cicilan. Pas gajian nanti, coba jumlahin dulu semua tagihan paylater dan cicilan HP. Dari situ kelihatan berapa uang yang benar-benar bisa kamu pakai bulan ini.",
+          "performance_score": 137.2,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18058261805597062",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang akhir-akhir ini sering kepikiran buat langsung resign tiap kali kerjaan terasa berat, coba tahan dulu sebentar.",
+          "performance_score": 136.1,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18107937017383453",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Saat kondisi keuangan terasa makin ketat, godaan buat cari jalan pintas justru biasanya makin besar.",
+          "performance_score": 129.85,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17999735333842261",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Kalau akhir-akhir ini kamu merasa pengeluaran makin terasa berat sementara pemasukan segitu-gitu aja, tiga batasan di atas bisa jadi rem paling realistis buat diamankan sekarang.",
+          "performance_score": 129.8,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18101630393442919",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Kapan hemat masih membantu, dan kapan malah bikin kamu menunda pengeluaran yang memang perlu? Pas cek pengeluaran bulan ini, coba pisahkan dua hal itu.",
+          "performance_score": 127.15,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18134066162308882",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+          "performance_score": 123.75,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17952298299127347",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang kerja kantoran dan mulai mikir soal penghasilan di luar gaji, coba petakan dulu apa yang sudah kamu punya.",
+          "performance_score": 119.6,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18107713925390139",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+          "performance_score": 74.8,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18168220465497432",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang baru mulai kerja tapi udah sibuk balas chat, pilih satu kebiasaan kecil dari jadwal ini buat dicoba besok. Jamnya contoh, bukan aturan. Geser sesuai jam kerja dan waktu istirahatmu.",
+          "performance_score": 74.2,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18136317973749386",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang tiap gajian langsung mikir, “Cukup nggak sampai akhir bulan?”, coba bagi uangnya sebelum mulai belanja.",
+          "performance_score": 73.3,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18135008095864386",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Pas gajian, coba catat dulu biaya yang wajib kamu bayar, termasuk ongkos buat berangkat kerja. Baru bagi sisanya ke pos lain.",
+          "performance_score": 69.6,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18026943440942009",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang tiap gajian langsung mikir, “Cukup nggak sampai akhir bulan?”, coba bagi uangnya sebelum mulai belanja.",
+          "performance_score": 68.5,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "17998227141113446",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Kalau selama ini nabungnya nunggu sisa gaji, coba balik urutannya pas gajian berikutnya.",
+          "performance_score": 46.9,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18236322322330433",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Buat kamu yang kerja kantoran dan masih buka chat kantor pas makan malam, coba cek lagi: mana yang memang perlu ditangani sekarang, mana yang bisa menunggu besok?",
+          "performance_score": 43.8,
+          "ab_result": "LOSER"
+        },
+        {
+          "media_id": "18118477601156668",
+          "reel_type": "REGULAR",
+          "graduation_strategy": null,
+          "hook": "Baru seminggu gajian, kamu sudah hitung: saldo ini cukup nggak buat makan dan ongkos sampai gajian lagi?",
+          "performance_score": 40.2,
+          "ab_result": "LOSER"
+        }
+      ]
+    }
+  ],
+  "type_comparison": {
+    "REGULAR": {
+      "count": 21,
+      "avg_score": 120.51,
+      "max_score": 317.35,
+      "min_score": 40.2
+    }
+  },
+  "skipped": [
+    {
+      "media_id": "18035159066872624",
+      "reason": "umur konten 0.1 jam (< 24.0 jam)"
+    },
+    {
+      "media_id": "18001779906112149",
+      "reason": "umur konten 0.1 jam (< 24.0 jam)"
+    },
+    {
+      "media_id": "17970085323233957",
+      "reason": "umur konten 0.1 jam (< 24.0 jam)"
+    }
+  ],
+  "failures": []
+}

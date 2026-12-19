@@ -1,0 +1,4 @@
+.env
+workspace/tmp_media/
+__pycache__/
+*.pyc

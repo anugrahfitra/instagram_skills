@@ -1,0 +1,5 @@
+requests
+gdown
+python-dotenv
+# Opsional: aktifkan baris berikut jika ingin upload ke AWS S3 / Cloudflare R2
+# boto3
